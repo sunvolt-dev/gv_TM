@@ -48,6 +48,10 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
 # backend/temp 전체 무시
 backend/temp/
 *.xlsx
